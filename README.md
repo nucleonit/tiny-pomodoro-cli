@@ -14,4 +14,4 @@ cd tiny-pomodoro-cli
 cargo run --release
 ``` 
 ---
-nucleon
+nucleon# tiny-pomodoro-cli
