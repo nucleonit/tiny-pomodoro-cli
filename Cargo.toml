@@ -1,0 +1,8 @@
+[package]
+name = "tiny-pomodoro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+owo-colors = "4.3"
+actually_beep = "0.1.1"
